@@ -69,6 +69,7 @@ e.g. `sample_1-#` #1-3 => `sample_1`,`sample_2`,`sample_3`
 - `bonus_vehicles` text marker	
 	- `d_bonus_vec_positions_1-8`	e.g d_bonus_vec_positions_7
 ### Unvisible Markers with mission definition 
+see: ..\Domination\co30_Domination.Altis\missions\fn_create_sm_bymarkers.sqf
 - Syntax ***d_smm|N1|Mission|...*** example: d_smm|21|stealflag|flag|1|smarmor|1|2|1|1|400|true|sminf|1|2|300|false
 	- ***N1 number must be uniqe***
 	- ***Mission - some have sub parameters 4. ..*** 
