@@ -1,5 +1,3 @@
-# Porting 
-
 The Domination mission may be modified in Eden editor.
 
 All maps supported by Domination are released as PBOs.  However you can use any PBO tool to modify and bundle your own mission modifications.  Choose `co30_Domination.Altis` as the PBO source to bundle the default map (Altis).
@@ -20,8 +18,8 @@ Remember that your modifications can only be shared with the community if you co
 
 explanation: **_1-X** means **_1** **_2** ... **_X**
 e.g. `sample_1-#` #1-3 => `sample_1`,`sample_2`,`sample_3`
-## Markers
-### neddded for gameplay
+# Markers
+## neddded for gameplay
 - `base_spawn_1` spwan point if revived
 - `d_camstart` for intro
 - `d_player_ammobox_pos_1-X`	amoboxes
@@ -35,17 +33,17 @@ e.g. `sample_1-#` #1-3 => `sample_1`,`sample_2`,`sample_3`
 - `d_runwaymarker` green
 - `d_enemy_base` rot
 
-### Mapmarkers for info
+## Mapmarkers for info
 - `Start`
 - `d_boats` etc	put a marker where you have plced boats
 
-### Additional vehicles/helis
+## Additional vehicles/helis
 - `d_base_anti_air_1-X`
 - `d_base_tank_1-..`
 - `d_base_apc_1-..`
 
 
-### Special places
+## Special places
 - Ammunition 
 	- helipad `D_AMMOLOAD` simulation on, show modell 
 - Heli/UAV repair
@@ -62,19 +60,15 @@ e.g. `sample_1-#` #1-3 => `sample_1`,`sample_2`,`sample_3`
 - All
 	- helipad `d_serviceall_trigger_1-X`
 
-
-	
--
-
-### Side Mission Markers
+## Side Mission Markers
 - `d_sm_loga`		where to deliver prisioners and other 
-#### Bonus delivery
+### Bonus delivery
 - `bonus_air`	text marker
 	- `d_bonus_air_positions_1-4`	e.g d_bonus_air_positions_3
 	- `d_bonus_air_positions_carrier_1-4` e.g d_bonus_air_positions_carrier_1
 - `bonus_vehicles` text marker	
 	- `d_bonus_vec_positions_1-8`	e.g d_bonus_vec_positions_7
-#### Unvisible Markers with mission definition 
+### Unvisible Markers with mission definition 
 - Syntax ***d_smm|N1|Mission|...*** example: d_smm|21|stealflag|flag|1|smarmor|1|2|1|1|400|true|sminf|1|2|300|false
 	- ***N1 number must be uniqe***
 	- ***Mission - some have sub parameters 4. ..*** 
@@ -127,30 +121,29 @@ e.g. `sample_1-#` #1-3 => `sample_1`,`sample_2`,`sample_3`
 			3. N3 number placement radius 
 			4. B4 bolean do patrol 
 
-## Areas - neddded for gameplay
+# Areas - neddded for gameplay
 - `d_whole_island`	whole island, to define the mid
 - `d_base_marker`	trigger for enemy at base
 - `d_runwaymarker` 	green, turns red if occupied
 - `d_isledefense_marker`	troups arround this area spawned if island defense is enabled
 
-## Systems - neddded for gameplay
+# Systems - neddded for gameplay
 - `d_zeus`,`HC_D_UNIT`, `Server`	put elsewhere e.g. corner of map
 - `d_target_XX`	domination targets, must be near towns - the main missons
 
-## Vehicle/heli placed in the base as head quarters
-### neddded for gameplay
+# Vehicle/heli placed in the base as head quarters
+## neddded for gameplay
 The vehicle must supoort vehicle-in-vehicle transport and other features, e.g. WY-55 Hellcat or CRV6e Bobcat
 - `d_vec_mhq_1` 
 - `d_vec_mhq_2`
-### optional additional HQs
+## optional additional HQs
 - `d_mhq_add_1-#` 
-### additional vehicles
+## additional vehicles
 d_add_vec_
 d_chopper
 d_the_carrier
-
 d_bar_x_1-3
-
 farp d_flag_bb
 
-DominationMissionGroup.vars delete it 
+# Problems
+If you use Eden editor don't forget deleting "../documents/Arma3/[your profilge]/DominationMissionGroup.vars" where Arma stores [missions parameter](https://community.bistudio.com/wiki/missionNamespace).
