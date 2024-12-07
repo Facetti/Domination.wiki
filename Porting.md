@@ -16,9 +16,10 @@ If you want to bundle or modify maps other than Altis follow these steps:
 Remember that your modifications can only be shared with the community if you contribute your work back to the source repository.
 
 
-explanation: **_1-X** means **_1** **_2** ... **_X**
-e.g. `sample_1-#` #1-3 => `sample_1`,`sample_2`,`sample_3`
+
 # Markers
+**`_1-X`** means **`_1`** **`_2`** ... **`_X`**
+e.g. `sample_1-#` `#1-3` => `sample_1`,`sample_2`,`sample_3`
 ## neddded for gameplay
 - `base_spawn_1` spwan point if revived
 - `d_camstart` for intro
@@ -139,7 +140,7 @@ The vehicle must supoort vehicle-in-vehicle transport and other features, e.g. W
 - `d_vec_mhq_2`
 ## optional additional HQs
 - `d_mhq_add_1-#` 
-## additional vehicles
+## additional vehicles (incomplete)
 d_add_vec_
 d_chopper
 d_the_carrier
