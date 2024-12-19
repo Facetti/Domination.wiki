@@ -12,6 +12,7 @@
 * <a name="NBV"></a>**Malden Blufor NBV** (co40_domination_x_xx_blufor_nbv.malden.pbo)
 * **Stratis Blufor** (co40_domination_x_xx_blufor.stratis.pbo)
 * **Stubbhult Blufor** (co40_domination_x_xx_blufor.stubhult.pbo)
+* **Virolathi Blufor** (co40_domination_x_xx_blufor.vt7.pbo)
 * **Altis TT PvPvE** (tvt50_domination_x_xx_tt.altis.pbo)
 * **Malden TT PvPvE** (tvt50_domination_x_xx_tt.malden.pbo)<br/><br/>
     > Those versions need just [Arma 3 vanilla](https://store.steampowered.com/app/107410/Arma_3/) (content from other A3 DLCs is also used but the missions run with A3 vanilla)
